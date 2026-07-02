@@ -34,7 +34,7 @@ class CreateAccountRequest extends BaseRequest
             'firstname'     =>['required', 'string', 'max:100'],
             'lastname'      =>['required','string','max:100'],
             'email'         =>['required','email',Rule::unique(Account::class, 'email')],
-            'phone_number'   =>['required','string','regex:/^[0-9]{10,15}$/',Rule::unique(Account::class,'phone')],
+            'phone_number'   =>['required','string','regex:/^[0-9]{10,15}$/',Rule::unique(Account::class,'phone_number')],
             'house_address'  =>['required','string'],
             'profession'    =>['required','string','max:100'],
             'gender'        =>['required','in:Male,Female'],
@@ -48,6 +48,8 @@ class CreateAccountRequest extends BaseRequest
         return [
             'firstname.required' => 'Firstname need to be submitted',
             'firstname.max' => 'Firstname cannot be more than 100 character'
+
+
         ];
     }
   

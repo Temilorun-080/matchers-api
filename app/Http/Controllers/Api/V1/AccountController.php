@@ -25,4 +25,6 @@ class AccountController extends Controller
     {
         return $this->successResponse(message:'Api is working');
     }
+
+    // public function getAccount
 }

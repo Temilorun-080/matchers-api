@@ -16,12 +16,12 @@ return new class extends Migration
             $table->string('firstname');
             $table->string('lastname');
             $table->string('email')->unique();
-            $table->string('phonenumber');
-            $table->text('houseaddress');
+            $table->string('phone_number');
+            $table->text('house_address');
             $table->string('profession');
             $table->enum('gender',['male','female']);
             $table->string('passport')->nullable();
-            $table->string('firebase_uid')->unique()->nullable();
+           
             $table->timestamps();
         });
     }
