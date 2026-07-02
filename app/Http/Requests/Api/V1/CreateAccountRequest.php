@@ -22,8 +22,7 @@ class CreateAccountRequest extends BaseRequest
     {
         $this->merge([
             'gender' =>ucfirst($this->input('gender')),
-            'firstname' =>ucfirst(trim($this->firstname)),
-            'lastname' => ucfirst(trim($this->lastname)),
+            
         ]);
        
     }
@@ -40,10 +39,16 @@ class CreateAccountRequest extends BaseRequest
             'profession'    =>['required','string','max:100'],
             'gender'        =>['required','in:Male,Female'],
             'passport'      =>['nullable','image','mimes:jpg,jpeg,png', 'max:2048']
-
-            
         ];
     }
 
+    #[Override]
+    public function messages():array
+    {
+        return [
+            'firstname.required' => 'Firstname need to be submitted',
+            'firstname.max' => 'Firstname cannot be more than 100 character'
+        ];
+    }
   
 }

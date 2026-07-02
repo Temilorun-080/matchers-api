@@ -36,7 +36,7 @@ public function accountRoutes(): void
         Route::prefix('api/v1/account/')
             ->namespace($this->namespace)
             ->group(function () {
-                include base_path('routes/v1/Account.php');
+                include base_path('routes/v1/account.php');
             });
     }
  

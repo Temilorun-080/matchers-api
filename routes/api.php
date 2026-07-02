@@ -6,7 +6,7 @@ use PHPUnit\Runner\Filter\IncludeNameFilterIterator;
 
 Route::prefix('v1')->group(function () {
      Route::prefix('account')->group(function(){
-         include base_path('routes/v1/Account.php');
+         include base_path('routes/v1/account.php');
 
      });
 });
