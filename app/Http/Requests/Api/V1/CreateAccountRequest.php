@@ -38,7 +38,7 @@ class CreateAccountRequest extends BaseRequest
             'phone_number'   =>['required','string','regex:/^[0-9]{10,15}$/',Rule::unique(Account::class,'phone')],
             'house_address'  =>['required','string'],
             'profession'    =>['required','string','max:100'],
-            'gender'        =>['required','in:male,female'],
+            'gender'        =>['required','in:Male,Female'],
             'passport'      =>['nullable','image','mimes:jpg,jpeg,png', 'max:2048']
 
             

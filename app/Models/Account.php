@@ -6,14 +6,14 @@ use Illuminate\Database\Eloquent\Model;
 
 class Account extends Model
 {
-    protected $table = 'account';
+    protected $table = 'accounts';
 
     protected $fillable = [
         'firstname',
         'lastname',
         'email',
-        'phonenumber',
-        'houseaddress',
+        'phone_number',
+        'house_address',
         'profession',
         'gender',
         'passport',
